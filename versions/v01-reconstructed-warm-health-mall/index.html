@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>v01 复刻版 - 温暖健康商城</title>
+    <style>
+      :root{--g:#24745a;--gd:#164d3d;--gold:#c9943f;--bg:#f6f7f4;--txt:#1f2a24;--muted:#6d756f;--line:#e4e8e2}
+      *{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--txt)}
+      .app{min-height:100vh;padding:42px 16px 82px;background:linear-gradient(145deg,#eaf4ef 0,#f6f1df 280px,var(--bg) 281px)}
+      h1,h2,h3,p{margin-top:0}p{color:var(--muted);font-size:13px;line-height:1.55}.ey{color:var(--g);font-size:12px;font-weight:800;margin-bottom:6px}
+      .top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px}.top h1{font-size:22px}.dot{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--g);font-weight:900}
+      .chips{display:flex;gap:8px;margin-bottom:14px}.chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;color:var(--muted);font-weight:800}.chips .on{background:var(--g);color:#fff}
+      .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:12px;box-shadow:0 10px 26px rgba(31,42,36,.06)}
+      .today{display:grid;grid-template-columns:1fr 86px;gap:12px;background:linear-gradient(145deg,#fff,#edf6f1)}.bowl{width:86px;height:86px;border-radius:26px;background:linear-gradient(145deg,#f7ebd6,#e8f5ee);position:relative}.bowl:after{content:"";position:absolute;left:18px;right:18px;bottom:24px;height:28px;border-radius:8px 8px 24px 24px;border:5px solid var(--gold);background:#fff8ec}
+      .actions{display:flex;gap:8px;margin-top:12px}.primary{border:0;border-radius:12px;background:var(--g);color:#fff;padding:10px 14px;font-weight:900}.ghost{border:0;border-radius:12px;background:#eaf4ef;color:var(--g);padding:10px 14px;font-weight:900}
+      .row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.mini{background:#f8faf6;border-radius:13px;padding:10px}.pack{width:50px;height:58px;border-radius:14px 14px 18px 18px;background:linear-gradient(145deg,#2e8a67,#174f3d);display:grid;place-items:center;color:#fff;font-weight:900}.pack.gold{background:linear-gradient(145deg,#d8aa52,#9a6a22)}.pack.rose{background:linear-gradient(145deg,#e2b6a1,#ad6f57)}.mini strong{color:var(--gold);font-size:12px}
+      .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.grid button{min-height:48px;border:1px solid var(--line);border-radius:14px;background:#fff;font-weight:850}
+      .doctor{display:grid;grid-template-columns:54px 1fr;gap:12px}.avatar{width:54px;height:54px;border-radius:18px;background:linear-gradient(145deg,var(--gd),var(--g));color:#fff;display:grid;place-items:center;font-weight:900;font-size:22px}
+      .tabs{position:fixed;left:0;right:0;bottom:0;height:72px;background:rgba(255,255,255,.96);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:8px 8px 10px}.tabs button{border:0;background:transparent;color:#9aa39d;font-size:11px;font-weight:850}.tabs .on{background:#eaf4ef;color:var(--g);border-radius:14px}
+    </style>
+  </head>
+  <body>
+    <main class="app">
+      <div class="top"><div><p class="ey">天物萃健康生活</p><h1>今天也好好照顾身体</h1></div><button class="dot">●</button></div>
+      <div class="chips"><button class="on">399会员</button><button>自用代理</button><button>普通顾客</button></div>
+      <section class="card today"><div><p class="ey">今日推荐</p><h2>早餐用代餐粥，减少空腹乱吃</h2><p>先把早餐稳定下来，再谈长期体重管理。</p></div><div class="bowl"></div></section>
+      <section class="card"><p class="ey">我的会员权益</p><h2>已解锁课程与打卡</h2><p>今日还未打卡，完成后同步到社群服务记录。</p><div class="actions"><button class="primary">去打卡</button><button class="ghost">看课程</button></div></section>
+      <section class="card"><p class="ey">精选健康商品</p><div class="row"><div class="mini"><div class="pack">萃</div><p>代餐粥</p><strong>会员 ¥199</strong></div><div class="mini"><div class="pack gold">营</div><p>营养素</p><strong>精选 ¥168</strong></div><div class="mini"><div class="pack rose">素</div><p>素食糕点</p><strong>尝鲜 ¥59</strong></div></div></section>
+      <section class="card"><p class="ey">按需求选</p><div class="grid"><button>体重管理</button><button>控糖友好</button><button>早餐替代</button><button>轻食补充</button></div></section>
+      <section class="card doctor"><div class="avatar">杨</div><div><p class="ey">杨医生推荐</p><h2>先建立稳定饮食结构</h2><p>3分钟健康课已更新，适合新会员先看。</p></div></section>
+    </main>
+    <nav class="tabs"><button class="on">首页</button><button>商城</button><button>打卡</button><button>学习</button><button>我的</button></nav>
+  </body>
+</html>

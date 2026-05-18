@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>天物萃小程序 UI 版本对比</title>
+    <style>
+      :root {
+        --ink: #17211b;
+        --muted: #667069;
+        --line: #e1e6df;
+        --paper: #ffffff;
+        --bg: #f2f3ee;
+        --green: #236f54;
+        --gold: #b98531;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at 10% 8%, rgba(35, 111, 84, 0.12), transparent 26%),
+          radial-gradient(circle at 88% 10%, rgba(185, 133, 49, 0.12), transparent 30%),
+          var(--bg);
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+
+      header {
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 34px 28px 16px;
+      }
+
+      h1, h2, h3, p { margin-top: 0; }
+
+      h1 {
+        margin-bottom: 10px;
+        font-size: 32px;
+        line-height: 1.18;
+      }
+
+      p {
+        color: var(--muted);
+        line-height: 1.7;
+      }
+
+      .notice {
+        max-width: 920px;
+        padding: 14px 16px;
+        border: 1px solid rgba(185, 133, 49, 0.28);
+        border-radius: 16px;
+        background: #fff8eb;
+        color: #75521c;
+        font-size: 14px;
+      }
+
+      .scoreboard {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 12px;
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 28px 20px;
+      }
+
+      .score {
+        padding: 16px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.78);
+        box-shadow: 0 16px 38px rgba(23, 33, 27, 0.06);
+      }
+
+      .score strong {
+        display: block;
+        margin-bottom: 6px;
+        color: var(--green);
+        font-size: 13px;
+      }
+
+      .score h2 {
+        margin-bottom: 8px;
+        font-size: 18px;
+      }
+
+      .score p {
+        margin-bottom: 0;
+        font-size: 13px;
+      }
+
+      .score.best {
+        border-color: rgba(35, 111, 84, 0.36);
+        background: #eef7f1;
+      }
+
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(330px, 1fr));
+        gap: 18px;
+        max-width: 2100px;
+        margin: 0 auto;
+        padding: 0 28px 40px;
+      }
+
+      .version {
+        min-width: 0;
+        padding: 16px;
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        background: rgba(255, 255, 255, 0.84);
+        box-shadow: 0 18px 46px rgba(23, 33, 27, 0.08);
+      }
+
+      .version-head {
+        min-height: 132px;
+      }
+
+      .version-head h2 {
+        margin-bottom: 8px;
+        font-size: 18px;
+      }
+
+      .version-head p {
+        margin-bottom: 10px;
+        font-size: 13px;
+      }
+
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .meta span {
+        padding: 5px 8px;
+        border-radius: 999px;
+        color: var(--green);
+        background: #e8f2ed;
+        font-size: 11px;
+        font-weight: 800;
+      }
+
+      .phone-frame {
+        width: 100%;
+        max-width: 390px;
+        height: 844px;
+        margin: 0 auto;
+        overflow: hidden;
+        border: 10px solid #202822;
+        border-radius: 42px;
+        background: #f6f7f3;
+        box-shadow: 0 16px 38px rgba(23, 33, 27, 0.16);
+      }
+
+      iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 0;
+        background: #f6f7f3;
+      }
+
+      .review {
+        max-width: 1440px;
+        margin: 0 auto 48px;
+        padding: 0 28px;
+      }
+
+      .review-card {
+        padding: 22px;
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        background: var(--paper);
+      }
+
+      .review-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+        margin-top: 14px;
+      }
+
+      .review-grid div {
+        padding: 14px;
+        border-radius: 16px;
+        background: #f7f9f5;
+      }
+
+      .review-grid strong {
+        color: var(--green);
+      }
+
+      @media (max-width: 1380px) {
+        .gallery { grid-template-columns: repeat(2, minmax(330px, 1fr)); }
+        .scoreboard { grid-template-columns: repeat(2, 1fr); }
+      }
+
+      @media (max-width: 740px) {
+        header, .scoreboard, .gallery, .review { padding-left: 14px; padding-right: 14px; }
+        .gallery, .scoreboard, .review-grid { grid-template-columns: 1fr; }
+        .phone-frame { height: 760px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>天物萃小程序 UI 版本对比</h1>
+      <p class="notice">
+        v01-v03 是根据迭代记录重建的复刻版，不是原始文件；v04 是当前已完整归档版本。这个页面用于直观比较方向，不再覆盖任何版本。
+      </p>
+    </header>
+
+    <section class="scoreboard">
+      <article class="score">
+        <strong>v01 · 6.1/10</strong>
+        <h2>温暖但像功能展示</h2>
+        <p>氛围较舒服，五 Tab 和身份切换完整，但商城路径和决策层级弱。</p>
+      </article>
+      <article class="score">
+        <strong>v02 · 6.8/10</strong>
+        <h2>任务感更好</h2>
+        <p>今日计划、省钱账本、场景选品更接近产品逻辑，但交易链路不够完整。</p>
+      </article>
+      <article class="score">
+        <strong>v03 · 4.9/10</strong>
+        <h2>过度极简</h2>
+        <p>路径集中，但削掉了会员、学习、打卡的必要价值，是错误方向。</p>
+      </article>
+      <article class="score">
+        <strong>v04 · 7.4/10</strong>
+        <h2>完整度最高</h2>
+        <p>商城、会员、学习、打卡都回来了，可作为功能基线。</p>
+      </article>
+      <article class="score best">
+        <strong>v05 · 8.1/10 · 当前最佳</strong>
+        <h2>美学基线</h2>
+        <p>保留 v04 完整度，同时升级为更高端的健康会员零售视觉。</p>
+      </article>
+    </section>
+
+    <section class="gallery">
+      <article class="version">
+        <div class="version-head">
+          <h2>v01 复刻：温暖健康商城</h2>
+          <p>优点是有温度和完整 Tab；问题是模块堆叠，购买路径弱。</p>
+          <div class="meta"><span>复刻</span><span>温暖</span><span>功能展示</span></div>
+        </div>
+        <div class="phone-frame">
+          <iframe src="./versions/v01-reconstructed-warm-health-mall/index.html" title="v01"></iframe>
+        </div>
+      </article>
+
+      <article class="version">
+        <div class="version-head">
+          <h2>v02 复刻：今日计划</h2>
+          <p>任务驱动更对，严选理由开始出现；但商城和交易仍不够成熟。</p>
+          <div class="meta"><span>复刻</span><span>任务驱动</span><span>场景选品</span></div>
+        </div>
+        <div class="phone-frame">
+          <iframe src="./versions/v02-reconstructed-daily-plan/index.html" title="v02"></iframe>
+        </div>
+      </article>
+
+      <article class="version">
+        <div class="version-head">
+          <h2>v03 复刻：过度极简</h2>
+          <p>它证明了“删减不是高级”。商业和留存价值被压薄。</p>
+          <div class="meta"><span>复刻</span><span>极简失败</span><span>路径单薄</span></div>
+        </div>
+        <div class="phone-frame">
+          <iframe src="./versions/v03-reconstructed-minimal-core-flow/index.html" title="v03"></iframe>
+        </div>
+      </article>
+
+      <article class="version">
+        <div class="version-head">
+          <h2>v04 当前：恢复完整板块</h2>
+          <p>功能基线。商城完整，会员、学习、打卡恢复，但视觉还不够高级。</p>
+          <div class="meta"><span>原文件归档</span><span>功能基线</span><span>可继续迭代</span></div>
+        </div>
+        <div class="phone-frame">
+          <iframe src="./versions/v04-restored-member-learning-checkin/index.html" title="v04"></iframe>
+        </div>
+      </article>
+
+      <article class="version">
+        <div class="version-head">
+          <h2>v05 当前：高端健康会员商城</h2>
+          <p>当前最佳。基于 v04 完整结构，重点升级品牌气质、商品陈列、价格层级和服务感。</p>
+          <div class="meta"><span>原文件归档</span><span>当前最佳</span><span>美学基线</span></div>
+        </div>
+        <div class="phone-frame">
+          <iframe src="./versions/v05-premium-health-retail/index.html" title="v05"></iframe>
+        </div>
+      </article>
+    </section>
+
+    <section class="review">
+      <div class="review-card">
+        <h2>我的自审结论</h2>
+        <p>
+          当前最好的版本是 v05。v04 仍然是功能基线，但 v05 在保留完整业务结构的前提下，把品牌首屏、商品陈列、价格层级、会员学习打卡的视觉秩序做得更像一个有品位的健康会员商城。v02 的任务驱动仍值得继续吸收；v03 继续作为反例。
+        </p>
+        <div class="review-grid">
+          <div><strong>最佳基线</strong><p>v05，作为后续对外展示和继续设计的主版本。</p></div>
+          <div><strong>应继续吸收</strong><p>v02 的任务驱动：首页今日计划、省钱账本。</p></div>
+          <div><strong>应避免</strong><p>v03 的过度删减，不能为了简洁牺牲业务价值。</p></div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
