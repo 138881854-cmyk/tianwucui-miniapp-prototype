@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>天物萃小程序 V05 高端健康会员商城</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="workspace">
+      <section class="phone" aria-label="天物萃小程序高保真原型">
+        <div class="statusbar">
+          <span>20:58</span>
+          <span>5G 92%</span>
+        </div>
+
+        <section class="screen active" data-screen="home">
+          <header class="home-hero">
+            <div class="home-top">
+              <div>
+                <p class="eyebrow">天物萃</p>
+                <h1>健康生活，不靠硬撑</h1>
+              </div>
+              <button class="icon-btn" type="button" aria-label="购物车" data-go="cart">
+                <span>袋</span>
+                <em id="cartBadge">1</em>
+              </button>
+            </div>
+
+            <div class="role-control" aria-label="原型身份切换">
+              <button class="active" type="button" data-role="vip">399会员</button>
+              <button type="button" data-role="agent">自用代理</button>
+              <button type="button" data-role="normal">普通顾客</button>
+            </div>
+          </header>
+
+          <div class="scroll home-v06">
+            <section class="home-priority">
+              <div>
+                <p class="eyebrow">今天从哪开始</p>
+                <h2>先把一天吃稳，再慢慢变轻</h2>
+                <p>不急着下单，先用一个 7 天节奏看清早餐、加餐和晚餐习惯，再决定课程、会员或产品怎么配。</p>
+              </div>
+              <div class="priority-meter" aria-label="7天轻体验">
+                <strong>7</strong>
+                <span>天轻体验</span>
+              </div>
+            </section>
+
+            <section class="home-carousel" aria-label="首页核心推荐">
+              <article class="carousel-card value-card">
+                <div class="slide-index">01</div>
+                <div class="slide-copy">
+                  <p class="eyebrow">先建立判断</p>
+                  <h2>健康管理不是硬扛，是把每天的选择变简单</h2>
+                  <p>从一顿稳定早餐、一次轻加餐、一个可执行的打卡开始，让顾客先感到“我做得到”。</p>
+                </div>
+                <div class="slide-actions">
+                  <button class="primary" type="button" data-go="checkin">开始体验</button>
+                  <button class="secondary" type="button" data-go="member">看会员</button>
+                </div>
+              </article>
+
+              <article class="carousel-card plan-card">
+                <div class="slide-index">02</div>
+                <div class="slide-copy">
+                  <p class="eyebrow">7 天轻计划</p>
+                  <h2>先试一个小周期，再决定要不要长期跟</h2>
+                  <p>记录早餐、饮水、加餐和晚间状态，系统把课程、社群和商城入口按节奏给出来。</p>
+                </div>
+                <div class="plan-steps">
+                  <span>早餐稳定</span>
+                  <span>直播答疑</span>
+                  <span>复盘补货</span>
+                </div>
+              </article>
+
+              <article class="carousel-card course-card">
+                <div class="slide-index">03</div>
+                <div class="slide-copy">
+                  <p class="eyebrow">今晚 20:00</p>
+                  <h2>直播先讲清楚，哪些人适合代餐和营养补充</h2>
+                  <p>课程承担信任建立，商城承担精选购买，线下社群承接更细的陪伴服务。</p>
+                </div>
+                <div class="slide-actions">
+                  <button class="primary" type="button" data-go="learn">预约直播</button>
+                </div>
+              </article>
+            </section>
+
+            <section class="home-pathway">
+              <button class="path-card" type="button" data-go="checkin">
+                <span>测</span>
+                <strong>今天状态</strong>
+                <small>30 秒选择早餐、饮水、加餐情况</small>
+              </button>
+              <button class="path-card" type="button" data-go="learn">
+                <span>学</span>
+                <strong>听一节课</strong>
+                <small>先懂原则，减少盲买和焦虑</small>
+              </button>
+              <button class="path-card" type="button" data-go="shop">
+                <span>配</span>
+                <strong>按场景选</strong>
+                <small>需要补充时，再进入精选商城</small>
+              </button>
+            </section>
+
+            <section class="home-trust">
+              <div>
+                <p class="eyebrow">适合 C 端顾客的首页节奏</p>
+                <h2>先给陪伴感，再给购买理由</h2>
+                <p>399 会员、自用代理和普通顾客都先看到同一条轻路径：体验、学习、打卡、再复购。经营型代理的后台能力放到后续个人中心，不干扰主流顾客。</p>
+              </div>
+              <div class="trust-points">
+                <span>课程建立信任</span>
+                <span>打卡制造连续性</span>
+                <span>商城解决复购</span>
+              </div>
+            </section>
+
+            <section class="soft-shop-entry">
+              <div class="section-head">
+                <div>
+                  <p class="eyebrow">需要时再买</p>
+                  <h2>先从最常见的早餐问题开始</h2>
+                </div>
+                <button class="text-link" type="button" data-go="shop">进入商城</button>
+              </div>
+              <article class="featured-product calm-product">
+                <button class="featured-main" type="button" data-open-product="porridge">
+                  <div class="visual-stage">
+                    <div class="pack porridge"><span>萃</span></div>
+                  </div>
+                  <div class="featured-copy">
+                    <div class="tags">
+                      <span>早餐替代</span>
+                      <span>会员复购</span>
+                    </div>
+                    <h3>天物萃代餐粥</h3>
+                    <p>适合早餐不稳定、想减少油腻外卖的人。先看适配理由，再决定是否加入周期计划。</p>
+                    <div class="price-row">
+                      <strong id="homeV06Price">¥199</strong>
+                      <small id="homeV06Label">399会员价</small>
+                    </div>
+                  </div>
+                </button>
+                <button class="mini-buy" type="button" data-buy="porridge">加入</button>
+              </article>
+            </section>
+          </div>
+
+          <div class="scroll">
+            <section class="daily-card">
+              <div class="daily-copy">
+                <p class="eyebrow">今天建议</p>
+                <h2 id="homeTaskTitle">早餐补货 + 晚上直播</h2>
+                <p id="homeTaskDesc">你常购的代餐粥预计 5 天后吃完，今晚有杨医生直播。</p>
+              </div>
+              <div class="daily-actions">
+                <button class="primary" type="button" data-go="shop">去补货</button>
+                <button class="secondary" type="button" data-go="learn">看直播</button>
+              </div>
+            </section>
+
+            <section class="quick-grid" aria-label="快捷入口">
+              <button type="button" data-go="shop"><span>买</span>商城</button>
+              <button type="button" data-go="member"><span>会</span>会员</button>
+              <button type="button" data-go="learn"><span>播</span>直播</button>
+              <button type="button" data-go="checkin"><span>记</span>打卡</button>
+            </section>
+
+            <section class="section-block">
+              <div class="section-head">
+                <div>
+                  <p class="eyebrow">严选推荐</p>
+                  <h2>先解决早餐，再谈长期管理</h2>
+                </div>
+                <button class="text-link" type="button" data-go="shop">全部</button>
+              </div>
+              <article class="featured-product">
+                <button class="featured-main" type="button" data-open-product="porridge">
+                  <div class="visual-stage">
+                    <div class="pack porridge"><span>萃</span></div>
+                  </div>
+                  <div class="featured-copy">
+                    <div class="tags">
+                      <span>早餐替代</span>
+                      <span>复购优先</span>
+                    </div>
+                    <h3>天物萃代餐粥</h3>
+                    <p>五谷 + 蛋白质，适合早餐不稳定、想少吃油腻外卖的人。</p>
+                    <div class="price-row">
+                      <strong id="homePorridgePrice">¥199</strong>
+                      <small id="homePorridgeLabel">399会员价</small>
+                    </div>
+                  </div>
+                </button>
+                <button class="mini-buy" type="button" data-buy="porridge">加购</button>
+              </article>
+            </section>
+
+            <section class="section-block">
+              <div class="section-head">
+                <div>
+                  <p class="eyebrow">按需求买</p>
+                  <h2>不是所有健康产品都适合你</h2>
+                </div>
+              </div>
+              <div class="scenario-grid">
+                <button type="button" data-go="shop" data-scene="breakfast">
+                  <strong>早餐替代</strong>
+                  <span>代餐粥 / 代餐粉</span>
+                </button>
+                <button type="button" data-go="shop" data-scene="weight">
+                  <strong>体重管理</strong>
+                  <span>控卡 / 饱腹</span>
+                </button>
+                <button type="button" data-go="shop" data-scene="nutrition">
+                  <strong>营养补充</strong>
+                  <span>维矿 / 蛋白</span>
+                </button>
+                <button type="button" data-go="shop" data-scene="snack">
+                  <strong>轻负担零食</strong>
+                  <span>素食糕点</span>
+                </button>
+              </div>
+            </section>
+
+            <section class="advisor-strip">
+              <div class="avatar">杨</div>
+              <div>
+                <p class="eyebrow">杨医生今晚直播</p>
+                <h2>代餐不是少吃，是重建一日结构</h2>
+                <p>公开课可跳视频号，会员课建议小鹅通承接回放。</p>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="shop">
+          <header class="shop-header">
+            <div class="nav-line">
+              <button class="back" type="button" data-go="home">‹</button>
+              <div>
+                <p class="eyebrow">精选健康商城</p>
+                <h1>按场景找到合适产品</h1>
+              </div>
+              <button class="icon-btn compact" type="button" data-go="cart" aria-label="购物车">
+                <span>袋</span>
+                <em id="cartBadgeShop">1</em>
+              </button>
+            </div>
+            <label class="search">
+              <span>⌕</span>
+              <input type="search" value="搜索代餐、营养素、有机食品" aria-label="搜索商品" />
+            </label>
+          </header>
+
+          <div class="sticky-filter">
+            <button class="active" type="button" data-filter="all">全部</button>
+            <button type="button" data-filter="breakfast">早餐</button>
+            <button type="button" data-filter="weight">体重管理</button>
+            <button type="button" data-filter="nutrition">营养补充</button>
+            <button type="button" data-filter="snack">轻食零食</button>
+          </div>
+
+          <div class="scroll shop-scroll">
+            <section class="member-price-card">
+              <div>
+                <p class="eyebrow">当前价格体系</p>
+                <h2 id="shopRoleTitle">399会员价已生效</h2>
+                <p id="shopRoleDesc">商品会优先显示你当前能买到的价格。</p>
+              </div>
+              <button class="secondary" type="button" data-go="member">权益</button>
+            </section>
+
+            <section class="product-feed" aria-label="商品列表">
+              <article class="product-card" data-category="breakfast weight" data-product="porridge">
+                <button class="product-body" type="button" data-open-product="porridge">
+                  <div class="product-image">
+                    <div class="pack porridge"><span>萃</span></div>
+                  </div>
+                  <div class="product-copy">
+                    <div class="tags">
+                      <span>早餐替代</span>
+                      <span>体重管理</span>
+                    </div>
+                    <h2>天物萃代餐粥</h2>
+                    <p>五谷 + 蛋白质，适合早餐不稳定的人。建议搭配每日打卡。</p>
+                    <div class="choose-reason">严选理由：使用场景明确，适合长期复购。</div>
+                  </div>
+                </button>
+                <div class="product-footer">
+                  <div>
+                    <strong id="shopPorridgePrice">¥199</strong>
+                    <small id="shopPorridgeLabel">399会员价</small>
+                  </div>
+                  <button class="buy" type="button" data-buy="porridge">加入</button>
+                </div>
+              </article>
+
+              <article class="product-card" data-category="breakfast weight" data-product="powder">
+                <button class="product-body" type="button" data-open-product="powder">
+                  <div class="product-image">
+                    <div class="pack powder"><span>粉</span></div>
+                  </div>
+                  <div class="product-copy">
+                    <div class="tags">
+                      <span>控卡</span>
+                      <span>便携</span>
+                    </div>
+                    <h2>天物萃代餐粉</h2>
+                    <p>更适合通勤和办公室场景，便携冲泡，降低外食频次。</p>
+                    <div class="choose-reason">严选理由：便携性强，适合工作日替餐。</div>
+                  </div>
+                </button>
+                <div class="product-footer">
+                  <div>
+                    <strong id="shopPowderPrice">¥199</strong>
+                    <small id="shopPowderLabel">399会员价</small>
+                  </div>
+                  <button class="buy" type="button" data-buy="powder">加入</button>
+                </div>
+              </article>
+
+              <article class="product-card" data-category="nutrition" data-product="nutrient">
+                <button class="product-body" type="button" data-open-product="nutrient">
+                  <div class="product-image">
+                    <div class="pack nutrient"><span>营</span></div>
+                  </div>
+                  <div class="product-copy">
+                    <div class="tags">
+                      <span>营养补充</span>
+                      <span>随餐</span>
+                    </div>
+                    <h2>复合维矿营养素</h2>
+                    <p>适合饮食结构不稳定的人做基础补充，不替代正餐。</p>
+                    <div class="choose-reason">严选理由：基础补充，不制造健康焦虑。</div>
+                  </div>
+                </button>
+                <div class="product-footer">
+                  <div>
+                    <strong>¥168</strong>
+                    <small>精选价</small>
+                  </div>
+                  <button class="buy" type="button" data-buy="nutrient">加入</button>
+                </div>
+              </article>
+
+              <article class="product-card" data-category="snack" data-product="cake">
+                <button class="product-body" type="button" data-open-product="cake">
+                  <div class="product-image">
+                    <div class="pack cake"><span>素</span></div>
+                  </div>
+                  <div class="product-copy">
+                    <div class="tags">
+                      <span>素食轻点</span>
+                      <span>低甜</span>
+                    </div>
+                    <h2>低甜素食糕点</h2>
+                    <p>给下午茶一个低负担选择，减少失控加餐。</p>
+                    <div class="choose-reason">严选理由：满足口腹感，降低乱吃概率。</div>
+                  </div>
+                </button>
+                <div class="product-footer">
+                  <div>
+                    <strong>¥59</strong>
+                    <small>尝鲜价</small>
+                  </div>
+                  <button class="buy" type="button" data-buy="cake">加入</button>
+                </div>
+              </article>
+            </section>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="product">
+          <header class="detail-nav">
+            <button class="back" type="button" data-go="shop">‹</button>
+            <button class="icon-btn compact" type="button" data-go="cart" aria-label="购物车">
+              <span>袋</span>
+              <em id="cartBadgeDetail">1</em>
+            </button>
+          </header>
+
+          <div class="scroll detail-scroll">
+            <section class="detail-visual">
+              <div class="product-image hero">
+                <div class="pack porridge hero-pack" id="detailPack"><span id="detailMark">萃</span></div>
+              </div>
+            </section>
+
+            <section class="detail-card">
+              <div class="tags" id="detailTags">
+                <span>早餐替代</span>
+                <span>体重管理</span>
+              </div>
+              <h1 id="detailName">天物萃代餐粥</h1>
+              <p id="detailDesc">五谷 + 蛋白质，适合早餐不稳定、想减少油腻外卖的人。</p>
+              <div class="detail-price-row">
+                <div>
+                  <strong id="detailPrice">¥199</strong>
+                  <small id="detailPriceLabel">399会员价</small>
+                </div>
+                <button class="secondary" type="button" data-go="member">看权益</button>
+              </div>
+            </section>
+
+            <section class="detail-card">
+              <h2>为什么推荐</h2>
+              <div class="reason-list" id="detailReasons">
+                <div><span>1</span>使用场景清楚，不靠概念卖货。</div>
+                <div><span>2</span>适合作为会员长期复购品。</div>
+                <div><span>3</span>可以和打卡、课程形成闭环。</div>
+              </div>
+            </section>
+
+            <section class="detail-card">
+              <h2>规格与吃法</h2>
+              <div class="spec-grid">
+                <div><span>规格</span><strong id="detailSpec">1桶 / 7餐</strong></div>
+                <div><span>建议</span><strong id="detailUsage">早餐替代</strong></div>
+                <div><span>搭配</span><strong>温水 + 课程打卡</strong></div>
+                <div><span>服务</span><strong>可同步补货记录</strong></div>
+              </div>
+            </section>
+
+            <section class="detail-card">
+              <h2>适合谁</h2>
+              <div class="fit-tags" id="detailFits">
+                <span>早餐经常不稳定</span>
+                <span>想减少外卖早餐</span>
+                <span>需要体重管理陪伴</span>
+              </div>
+            </section>
+
+            <section class="detail-card health-note">
+              <h2>健康提示</h2>
+              <p>本页面仅提供健康生活方式参考，不构成医疗建议。特殊人群请先咨询专业医生。</p>
+            </section>
+          </div>
+
+          <div class="buybar">
+            <button class="secondary" type="button" data-add-current>加入购物袋</button>
+            <button class="primary" type="button" data-buy-current>立即购买</button>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="cart">
+          <header class="shop-header simple">
+            <div class="nav-line">
+              <button class="back" type="button" data-go="shop">‹</button>
+              <div>
+                <p class="eyebrow">购物袋</p>
+                <h1>确认要买的产品</h1>
+              </div>
+            </div>
+          </header>
+
+          <div class="scroll cart-scroll">
+            <section class="cart-list" id="cartList"></section>
+            <section class="cart-service">
+              <p class="eyebrow">服务提示</p>
+              <h2>补货会同步到会员记录</h2>
+              <p>顾问只看到必要状态，不展示隐私健康数据。</p>
+            </section>
+          </div>
+
+          <div class="buybar">
+            <div>
+              <span>合计</span>
+              <strong id="cartTotal">¥199</strong>
+            </div>
+            <button class="primary" type="button" data-go="checkout">去结算</button>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="checkout">
+          <header class="shop-header simple">
+            <div class="nav-line">
+              <button class="back" type="button" data-go="cart">‹</button>
+              <div>
+                <p class="eyebrow">订单确认</p>
+                <h1>支付前最后确认</h1>
+              </div>
+            </div>
+          </header>
+
+          <div class="scroll checkout-scroll">
+            <section class="address-card">
+              <div>
+                <p class="eyebrow">收货地址</p>
+                <h2>陈女士 138****8800</h2>
+                <p>上海市徐汇区 天物萃健康生活馆附近</p>
+              </div>
+              <button class="text-link" type="button">修改</button>
+            </section>
+
+            <section class="checkout-list" id="checkoutList"></section>
+
+            <section class="summary">
+              <div><span>商品金额</span><strong id="checkoutSubtotal">¥199</strong></div>
+              <div><span>运费</span><strong>¥0</strong></div>
+              <div><span>身份优惠</span><strong id="checkoutDiscount">已按会员价</strong></div>
+            </section>
+          </div>
+
+          <div class="buybar">
+            <div>
+              <span>实付</span>
+              <strong id="checkoutTotal">¥199</strong>
+            </div>
+            <button class="primary" type="button" data-go="success">微信支付</button>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="member">
+          <header class="shop-header simple">
+            <div class="nav-line">
+              <button class="back" type="button" data-go="home">‹</button>
+              <div>
+                <p class="eyebrow">会员中心</p>
+                <h1>399 会员不是折扣卡</h1>
+              </div>
+            </div>
+          </header>
+          <div class="scroll member-scroll">
+            <section class="member-hero member-hero-rich">
+              <div>
+                <p class="eyebrow">年度社群会员</p>
+                <h2>产品复购、课程学习、每日打卡和社群陪伴放在一起</h2>
+                <p>适合长期吃产品、需要节奏感和有人提醒的人。</p>
+              </div>
+              <div class="member-price">
+                <span>¥</span>
+                <strong>399</strong>
+                <small>/ 年</small>
+              </div>
+              <button class="primary" type="button">开通 / 续费会员</button>
+            </section>
+
+            <section class="member-status-card">
+              <div>
+                <p class="eyebrow">当前权益</p>
+                <h2>已节省 ¥198，本周已打卡 5 天</h2>
+                <p>下一次代餐粥补货建议：5 天后。今晚 20:30 有会员直播。</p>
+              </div>
+              <button class="secondary" type="button" data-go="shop">去补货</button>
+            </section>
+
+            <section class="member-section">
+              <div class="section-head">
+                <div>
+                  <p class="eyebrow">四个核心权益</p>
+                  <h2>会员价值要看得见、用得上</h2>
+                </div>
+              </div>
+              <div class="member-benefit-grid">
+                <article>
+                  <span>价</span>
+                  <h3>商品会员价</h3>
+                  <p>代餐粥 ¥199，长期复购直接感知省钱。</p>
+                </article>
+                <article>
+                  <span>课</span>
+                  <h3>全年会员课</h3>
+                  <p>营养课、运动跟练、直播回放按节奏更新。</p>
+                </article>
+                <article>
+                  <span>卡</span>
+                  <h3>每日打卡</h3>
+                  <p>记录早餐、体重、运动和状态，社群可跟进。</p>
+                </article>
+                <article>
+                  <span>群</span>
+                  <h3>社群陪伴</h3>
+                  <p>提醒、答疑、活动和复盘放在线下群里完成。</p>
+                </article>
+              </div>
+            </section>
+
+            <section class="member-section">
+              <div class="section-head">
+                <div>
+                  <p class="eyebrow">会员价对比</p>
+                  <h2>让用户明白为什么要开</h2>
+                </div>
+              </div>
+              <div class="price-compare-list">
+                <div><span>代餐粥</span><strong>普通 ¥298</strong><em>会员 ¥199</em></div>
+                <div><span>代餐粉</span><strong>普通 ¥298</strong><em>会员 ¥199</em></div>
+                <div><span>会员课</span><strong>普通不可看</strong><em>全年解锁</em></div>
+                <div><span>每日打卡</span><strong>普通预览</strong><em>会员使用</em></div>
+              </div>
+            </section>
+
+            <section class="member-section premium-service">
+              <p class="eyebrow">高端服务承接</p>
+              <h2>13800 健康管理适合需要专人跟进的人</h2>
+              <p>小程序展示服务、收集档案和记录阶段进度；真正交付由顾问、微信群和线下服务完成。</p>
+              <button class="secondary" type="button">了解 13800 服务</button>
+            </section>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="learn">
+          <header class="shop-header simple">
+            <div class="nav-line">
+              <button class="back" type="button" data-go="home">‹</button>
+              <div>
+                <p class="eyebrow">学习与直播</p>
+                <h1>课程入口在小程序</h1>
+              </div>
+            </div>
+          </header>
+          <div class="scroll learn-scroll">
+            <section class="course-hero-card">
+              <div class="course-cover">
+                <span>第 1 周</span>
+              </div>
+              <div>
+                <p class="eyebrow">今日推荐 12 分钟</p>
+                <h2>减重不是少吃，是先稳定饮食结构</h2>
+                <p>会员课 · 已学到 06:20 · 今晚群内讨论</p>
+                <button class="primary" type="button">继续学习</button>
+              </div>
+            </section>
+
+            <section class="learning-stats">
+              <div><strong>18%</strong><span>学习进度</span></div>
+              <div><strong>5天</strong><span>本周打卡</span></div>
+              <div><strong>2场</strong><span>直播预约</span></div>
+            </section>
+
+            <section class="learn-section">
+              <div class="section-head">
+                <div>
+                  <p class="eyebrow">直播安排</p>
+                  <h2>公开直播和会员直播分开承接</h2>
+                </div>
+              </div>
+              <div class="live-list">
+                <article>
+                  <div class="live-time"><strong>20:30</strong><span>今晚</span></div>
+                  <div>
+                    <h3>杨医生：代餐不是少吃，是重建结构</h3>
+                    <p>公开直播，适合视频号承接，引流到小程序。</p>
+                  </div>
+                  <button class="secondary" type="button">预约</button>
+                </article>
+                <article>
+                  <div class="live-time member-live"><strong>周四</strong><span>会员</span></div>
+                  <div>
+                    <h3>会员答疑：早餐怎么搭配不饿</h3>
+                    <p>会员直播，建议小鹅通承接权限、回放和互动。</p>
+                  </div>
+                  <button class="secondary" type="button">进入</button>
+                </article>
+              </div>
+            </section>
+
+            <section class="learn-section">
+              <div class="section-head">
+                <div>
+                  <p class="eyebrow">学习路径</p>
+                  <h2>不是视频仓库，是一条陪伴路径</h2>
+                </div>
+              </div>
+              <div class="course-path">
+                <article class="active">
+                  <span>01</span>
+                  <div>
+                    <h3>免费体验课</h3>
+                    <p>3 节公开课，用来建立信任和转化会员。</p>
+                  </div>
+                  <em>可看</em>
+                </article>
+                <article>
+                  <span>02</span>
+                  <div>
+                    <h3>52 周营养健康课</h3>
+                    <p>399 会员按周解锁，配合社群主题运营。</p>
+                  </div>
+                  <em>会员</em>
+                </article>
+                <article>
+                  <span>03</span>
+                  <div>
+                    <h3>运动跟练与直播回放</h3>
+                    <p>短视频课程 + 直播回放，适合小鹅通承载。</p>
+                  </div>
+                  <em>更新</em>
+                </article>
+              </div>
+            </section>
+
+            <section class="learn-section">
+              <div class="section-head">
+                <div>
+                  <p class="eyebrow">最近回放</p>
+                  <h2>用户错过直播也能继续学</h2>
+                </div>
+              </div>
+              <div class="replay-grid">
+                <button type="button"><strong>控糖友好早餐</strong><span>18 分钟 · 回放</span></button>
+                <button type="button"><strong>代餐期常见问题</strong><span>24 分钟 · 回放</span></button>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="checkin">
+          <header class="shop-header simple">
+            <div class="nav-line">
+              <button class="back" type="button" data-go="home">‹</button>
+              <div>
+                <p class="eyebrow">每日打卡</p>
+                <h1>记录不是表单，是服务线索</h1>
+              </div>
+            </div>
+          </header>
+          <div class="scroll checkin-scroll">
+            <section class="checkin-summary">
+              <div>
+                <p class="eyebrow">本周状态</p>
+                <h2>早餐稳定 5 天，体重下降 0.6kg</h2>
+                <p>顾问建议：先保持早餐结构，不急着增加运动量。</p>
+              </div>
+              <div class="week-bars" aria-label="本周趋势">
+                <i style="height: 72%"></i>
+                <i style="height: 58%"></i>
+                <i style="height: 64%"></i>
+                <i style="height: 46%"></i>
+                <i style="height: 38%"></i>
+              </div>
+            </section>
+
+            <section class="checkin-form">
+              <div class="section-head">
+                <div>
+                  <p class="eyebrow">今日记录</p>
+                  <h2>三步完成，不折磨用户</h2>
+                </div>
+                <span class="streak-pill">连续 6 天</span>
+              </div>
+              <div class="checkin-type-grid">
+                <button class="active" type="button"><span>重</span>体重</button>
+                <button type="button"><span>餐</span>早餐</button>
+                <button type="button"><span>动</span>运动</button>
+                <button type="button"><span>心</span>情绪</button>
+              </div>
+              <div class="record-grid">
+                <label>
+                  <span>今日体重</span>
+                  <input type="text" value="58.4 kg" aria-label="今日体重" />
+                </label>
+                <label>
+                  <span>早餐</span>
+                  <input type="text" value="代餐粥 + 温水" aria-label="早餐记录" />
+                </label>
+              </div>
+              <label class="daily-note">
+                <span>今天一句话</span>
+                <textarea aria-label="今天一句话">早餐稳定，没有吃油条。上午没有明显饥饿。</textarea>
+              </label>
+              <div class="photo-upload">
+                <button type="button">＋ 上传早餐图</button>
+                <button type="button">＋ 上传体重图</button>
+              </div>
+              <button class="primary full" type="button">提交给社群服务记录</button>
+            </section>
+
+            <section class="checkin-section">
+              <div class="section-head">
+                <div>
+                  <p class="eyebrow">最近记录</p>
+                  <h2>用户和顾问都能快速看懂</h2>
+                </div>
+              </div>
+              <div class="recent-checkins">
+                <div><span>今天</span><strong>58.4kg</strong><em>早餐稳定</em></div>
+                <div><span>周六</span><strong>58.8kg</strong><em>运动 20 分钟</em></div>
+                <div><span>周五</span><strong>59.0kg</strong><em>晚餐偏油</em></div>
+              </div>
+            </section>
+
+            <section class="advisor-strip checkin-advisor">
+              <div class="avatar">顾</div>
+              <div>
+                <p class="eyebrow">顾问可见</p>
+                <h2>小程序沉淀记录，反馈仍然在群里完成</h2>
+                <p>这样既有系统感，也不会把健康管理做成冷冰冰的表单系统。</p>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="success">
+          <div class="success">
+            <div class="success-mark">✓</div>
+            <p class="eyebrow">支付成功</p>
+            <h1>订单已生成</h1>
+            <p>补货记录已同步。你可以继续浏览商城，或回首页查看今日任务。</p>
+            <div class="success-actions">
+              <button class="primary" type="button" data-go="home">回首页</button>
+              <button class="secondary" type="button" data-go="shop">继续逛</button>
+            </div>
+          </div>
+        </section>
+
+        <nav class="tabbar" aria-label="底部导航">
+          <button class="active" type="button" data-tab="home"><span>⌂</span>首页</button>
+          <button type="button" data-tab="shop"><span>▦</span>商城</button>
+          <button type="button" data-tab="checkin"><span>＋</span>打卡</button>
+          <button type="button" data-tab="learn"><span>▷</span>学习</button>
+          <button type="button" data-tab="member"><span>会</span>会员</button>
+        </nav>
+      </section>
+
+      <aside class="critique-panel">
+        <p class="eyebrow">V05 Premium Direction</p>
+        <h2>高端健康会员商城美学版</h2>
+        <p>
+          这版以 v04 为基线，保留完整业务结构，重点升级品牌首屏、商品陈列、会员权益、学习直播和打卡服务感。
+        </p>
+        <div class="panel-grid">
+          <div><strong>品牌</strong><span>深绿 + 米白 + 金棕</span></div>
+          <div><strong>商城</strong><span>编辑感严选货架</span></div>
+          <div><strong>会员</strong><span>权益价值可视化</span></div>
+          <div><strong>服务</strong><span>课程打卡有温度</span></div>
+        </div>
+      </aside>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

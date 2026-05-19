@@ -145,6 +145,8 @@ function renderRole() {
 
   setText("shopPowderPrice", money(productPrice("powder")));
   setText("shopPowderLabel", productLabel("powder"));
+  setText("homeV06Price", money(productPrice("porridge")));
+  setText("homeV06Label", productLabel("porridge"));
   renderProduct(currentProduct);
   renderCart();
 }
