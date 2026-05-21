@@ -4,8 +4,8 @@
 
 ## 包含内容
 
-- `index.html`：当前最佳高仿真版本 v05
-- `ui-compare.html`：v01-v05 并排对比页
+- `index.html`：当前最佳高仿真版本 v07
+- `ui-compare.html`：历史版本并排对比页
 - `styles.css` / `app.js`：原型样式和交互
 - `versions/`：版本归档
 - `.nojekyll`：避免 GitHub Pages 按 Jekyll 处理静态资源
@@ -32,7 +32,7 @@ https://你的GitHub用户名.github.io/tianwucui-prototype/
 https://你的GitHub用户名.github.io/tianwucui-prototype/
 ```
 
-打开当前最佳版本。
+打开当前最佳版本 v07。
 
 ```text
 https://你的GitHub用户名.github.io/tianwucui-prototype/ui-compare.html

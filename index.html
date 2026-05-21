@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>天物萃小程序 V05 高端健康会员商城</title>
+    <title>天物萃小程序 V07 我的中心与会员转化</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
@@ -520,16 +520,31 @@
             <div class="nav-line">
               <button class="back" type="button" data-go="home">‹</button>
               <div>
-                <p class="eyebrow">会员中心</p>
-                <h1>399 会员不是折扣卡</h1>
+                <p class="eyebrow">我的</p>
+                <h1>身份、订单和服务都在这里</h1>
               </div>
             </div>
           </header>
-          <div class="scroll member-scroll">
+          <div class="scroll profile-scroll">
+            <section class="profile-hero">
+              <div class="profile-avatar">萃</div>
+              <div>
+                <p class="eyebrow">399 会员 · 第 42 天</p>
+                <h2>张静，今天先完成打卡，再看晚上的直播</h2>
+                <p>你当前享受会员价，代餐粥预计 5 天后需要补货。</p>
+              </div>
+            </section>
+
+            <section class="profile-actions" aria-label="我的快捷入口">
+              <button type="button" data-go="cart"><span>单</span><strong>订单</strong><small>1 个待支付</small></button>
+              <button type="button" data-go="checkin"><span>卡</span><strong>打卡</strong><small>本周 5 天</small></button>
+              <button type="button" data-go="learn"><span>课</span><strong>课程</strong><small>2 节待学</small></button>
+            </section>
+
             <section class="member-hero member-hero-rich">
               <div>
                 <p class="eyebrow">年度社群会员</p>
-                <h2>产品复购、课程学习、每日打卡和社群陪伴放在一起</h2>
+                <h2>399 会员不是折扣卡，是复购、课程、打卡和社群陪伴</h2>
                 <p>适合长期吃产品、需要节奏感和有人提醒的人。</p>
               </div>
               <div class="member-price">
@@ -537,14 +552,14 @@
                 <strong>399</strong>
                 <small>/ 年</small>
               </div>
-              <button class="primary" type="button">开通 / 续费会员</button>
+              <button class="primary" type="button" data-go="memberPay">开通 / 续费会员</button>
             </section>
 
-            <section class="member-status-card">
+            <section class="profile-ledger">
               <div>
-                <p class="eyebrow">当前权益</p>
-                <h2>已节省 ¥198，本周已打卡 5 天</h2>
-                <p>下一次代餐粥补货建议：5 天后。今晚 20:30 有会员直播。</p>
+                <p class="eyebrow">会员省钱账本</p>
+                <h2>已节省 ¥198</h2>
+                <p>代餐粥 2 次、代餐粉 1 次、会员直播 3 场。</p>
               </div>
               <button class="secondary" type="button" data-go="shop">去补货</button>
             </section>
@@ -601,6 +616,57 @@
               <p>小程序展示服务、收集档案和记录阶段进度；真正交付由顾问、微信群和线下服务完成。</p>
               <button class="secondary" type="button">了解 13800 服务</button>
             </section>
+
+            <section class="profile-service-list">
+              <button type="button">
+                <span>自</span>
+                <div><strong>自用代理中心</strong><small>查看自用价、补货记录和推荐码</small></div>
+              </button>
+              <button type="button">
+                <span>档</span>
+                <div><strong>健康档案</strong><small>体重、饮食、运动和顾问备注</small></div>
+              </button>
+              <button type="button">
+                <span>顾</span>
+                <div><strong>联系顾问</strong><small>问题不要散落在群聊里</small></div>
+              </button>
+            </section>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="memberPay">
+          <header class="shop-header simple">
+            <div class="nav-line">
+              <button class="back" type="button" data-go="member">‹</button>
+              <div>
+                <p class="eyebrow">确认开通</p>
+                <h1>399 年度会员</h1>
+              </div>
+            </div>
+          </header>
+          <div class="scroll checkout-scroll">
+            <section class="member-pay-card">
+              <p class="eyebrow">你将获得</p>
+              <h2>会员价、全年课程、每日打卡和社群陪伴</h2>
+              <div class="member-pay-includes">
+                <span>代餐粥 ¥199 会员价</span>
+                <span>全年会员直播与回放</span>
+                <span>打卡记录顾问可见</span>
+                <span>补货提醒与活动优先</span>
+              </div>
+            </section>
+            <section class="summary">
+              <div><span>会员年费</span><strong>¥399</strong></div>
+              <div><span>有效期</span><strong>365 天</strong></div>
+              <div><span>开通后</span><strong>立即生效</strong></div>
+            </section>
+          </div>
+          <div class="buybar">
+            <div>
+              <span>实付</span>
+              <strong>¥399</strong>
+            </div>
+            <button class="primary" type="button" data-go="success">微信支付</button>
           </div>
         </section>
 
@@ -814,7 +880,7 @@
           <button type="button" data-tab="shop"><span>▦</span>商城</button>
           <button type="button" data-tab="checkin"><span>＋</span>打卡</button>
           <button type="button" data-tab="learn"><span>▷</span>学习</button>
-          <button type="button" data-tab="member"><span>会</span>会员</button>
+          <button type="button" data-tab="member"><span>我</span>我的</button>
         </nav>
       </section>
 
